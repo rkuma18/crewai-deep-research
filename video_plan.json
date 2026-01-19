@@ -1,0 +1,62 @@
+[
+    {
+        "videos": [
+            {
+                "title": "Why Are Pencils Yellow? The Surprising Truth!",
+                "hook_main": "Ever wondered why pencils are yellow? Here's the twist!",
+                "hook_alt": "Think you know why pencils are yellow? Guess again!",
+                "visuals": ["yellow pencil", "simple colored background"],
+                "tags": ["#microhistory", "#everydaythings", "#shorts"],
+                "cta": "What do you think about this origin? Share your thoughts!"
+            }
+        ]
+    },
+    {
+        "videos": [
+            {
+                "title": "The Unexpected Origin of Bubble Wrap!",
+                "hook_main": "Bubble wrap’s original purpose wasn’t what you think!",
+                "hook_alt": "Did you know bubble wrap had a totally different use?",
+                "visuals": ["bubble wrap", "pop it on camera"],
+                "tags": ["#microhistory", "#everydaythings", "#shorts"],
+                "cta": "What other everyday items have surprising origins? Comment below!"
+            }
+        ]
+    },
+    {
+        "videos": [
+            {
+                "title": "Why Do We Use the Emoji 🌟 for Stars?",
+                "hook_main": "This star emoji has a history you won't believe!",
+                "hook_alt": "Ever wondered why that star emoji looks familiar?",
+                "visuals": ["phone showing emojis", "drawing a star"],
+                "tags": ["#microhistory", "#everydaythings", "#shorts"],
+                "cta": "What emoji do you find most interesting? Let me know!"
+            }
+        ]
+    },
+    {
+        "videos": [
+            {
+                "title": "The Hidden History of the Paperclip!",
+                "hook_main": "Who knew the paperclip had such an intriguing backstory?",
+                "hook_alt": "The paperclip has a much cooler history than you think!",
+                "visuals": ["paperclip demonstration", "papers being organized"],
+                "tags": ["#microhistory", "#everydaythings", "#shorts"],
+                "cta": "What office supply has a story you want to know? Tell me!"
+            }
+        ]
+    },
+    {
+        "videos": [
+            {
+                "title": "Why Toilet Paper Is Rolled the Way It Is!",
+                "hook_main": "Toilet paper rolls aren’t just random—there's a reason!",
+                "hook_alt": "Have you ever questioned why toilet paper rolls this way?",
+                "visuals": ["toilet paper roll", "unrolling it fast"],
+                "tags": ["#microhistory", "#everydaythings", "#shorts"],
+                "cta": "Do you know any quirky facts about household items? Share!"
+            }
+        ]
+    }
+]
